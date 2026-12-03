@@ -2,6 +2,12 @@
   "note": "Newest first. Updated when the site grows. Prepend a dated group (or a line under today’s date). whats-new.html reads this file.",
   "groups": [
     {
+      "date": "3 Dec 2026",
+      "items": [
+        "A new page on <a href=\"boboteaza.html\">Bobotează</a> — the cross in the water, Sfântul Ion, and two plates."
+      ]
+    },
+    {
       "date": "2 Dec 2026",
       "items": [
         "A new page on <a href=\"anul-nou.html\">Anul Nou</a> — the plugușor, the sorcova, and two plates."
