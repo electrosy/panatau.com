@@ -10,7 +10,7 @@ var LASTMOD = {
   "forest.html": "2026-10-06",
   "wooden-churches.html": "2026-10-07",
   "pottery.html": "2026-10-09",
-  "winter.html": "2026-12-03",
+  "winter.html": "2026-12-04",
   "wildlife.html": "2026-10-13",
   "sea.html": "2026-10-14",
   "proverbs.html": "2026-10-15",
@@ -39,7 +39,7 @@ var LASTMOD = {
   "romance.html": "2026-11-25",
   "house.html": "2026-11-18",
   "borders.html": "2026-11-27",
-  "year.html": "2026-12-03",
+  "year.html": "2026-12-04",
   "orthodoxy.html": "2026-11-26",
   "north.html": "2026-11-24",
   "andrei.html": "2026-12-01",
@@ -48,7 +48,8 @@ var LASTMOD = {
   "ignat.html": "2026-12-01",
   "craciun.html": "2026-12-02",
   "anul-nou.html": "2026-12-03",
-  "boboteaza.html": "2026-12-03"
+  "boboteaza.html": "2026-12-04",
+  "ziua-ursului.html": "2026-12-04"
 };
 
 function walk(dir, out) {
