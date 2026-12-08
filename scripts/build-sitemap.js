@@ -50,7 +50,8 @@ var LASTMOD = {
   "anul-nou.html": "2026-12-03",
   "boboteaza.html": "2026-12-04",
   "ziua-ursului.html": "2026-12-04",
-  "babele.html": "2026-12-07"
+  "babele.html": "2026-12-07",
+  "moara.html": "2026-12-08"
 };
 
 function walk(dir, out) {
