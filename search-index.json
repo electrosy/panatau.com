@@ -804,6 +804,18 @@
       "text": "Home ro.net A small desk for Romanian search and news. Same idea as the news pages on stevenphilley.com, only for this site. We do not run the domain ro.net. This is a page on panatau.com. Search Places to look things up in Romanian. These are other people’s engines. We only point at them. Google România The ordinary web search, with Romanian results first. google.ro DuckDuckGo Web search set to Romanian. No account. duckduckgo.com Bing Microsoft’s search, country set to Romania. bing.com Wikipedia în română Not a crawler. The encyclopedia, when the question is a name, a place, or a saint. ro.wikipedia.org News The first desk is good news only. Headlines are linked to the outlet that published them. We do not rewrite the wire. Good news A short list of recent pieces that are actually good: a grant window for factories, a restored castle, an Art Nouveau city, a green county, a research…"
     },
     {
+      "title": "Rusalii",
+      "url": "rusalii.html",
+      "description": "Fifty days after Paște. The church calls it Pentecost, the Descent of the Holy Spirit. Many houses still say Rusalii. Linden and walnut go at the door, pelin and leuștean stay on the body, the Căluș comes for those the…",
+      "keywords": [
+        "The week",
+        "The branches",
+        "The Căluș",
+        "The graves"
+      ],
+      "text": "Home Rusalii Fifty days after Paște. The church calls it Pentecost, the Descent of the Holy Spirit. Many houses still say Rusalii. Linden and walnut go at the door, pelin and leuștean stay on the body, the Căluș comes for those the spirits have taken, and the graves are remembered with pomană. Imagined art — linden at the door and the church, not a photograph of one yard The week The day is the fiftieth after Paște. It moves with Easter. Around that Sunday the lane treats the week as dangerous. In that talk the Rusalii are spirits. They are said to take hold of a person who works, or who goes into the water to bathe. People still call that luați din Rusalii. The field waits, and the river waits. Not every house keeps the whole week idle. The shape of the feast is already on the year. The branches Where a yard still does it, someone cuts branches of linden, tei, and of walnut, nuc. They…"
+    },
+    {
       "title": "Salt",
       "url": "salt.html",
       "description": "Sare. The grain on the cloth and in the brine. Not a spa brochure, and not the wind off the mare.",
@@ -1061,6 +1073,7 @@
       "url": "whats-new.html",
       "description": "A dated list of what this site has added, from the GitHub Pages start through now.",
       "keywords": [
+        "10 Dec 2026",
         "9 Dec 2026",
         "8 Dec 2026",
         "7 Dec 2026",
@@ -1129,7 +1142,7 @@
         "9 Sept 2026",
         "8 Sept 2026"
       ],
-      "text": "Home What's new A dated list of what this site has added, from the GitHub Pages start through now. Newest first. Updated when the site grows. 9 Dec 2026 A new page on Sângiorz — the green branches, the milk measuring, and two plates. 8 Dec 2026 A little more copy on The mill — the line, the stone by the gate, and a second plate. 7 Dec 2026 A new page on Zilele Babelor — Baba Dochia, the nine days, and two plates. 4 Dec 2026 A new page on Ziua Ursului — the bear at the den, Stretenie, and two plates. 3 Dec 2026 A new page on Bobotează — the cross in the water, Sfântul Ion, and two plates. 2 Dec 2026 A new page on Anul Nou — the plugușor, the sorcova, and two plates. 1 Dec 2026 A new page on Crăciun — the morning after Ajun, the table, and two plates. 30 Nov 2026 A new page on Ignat — the straw, the pomana, and two plates. 27 Nov 2026 A new page on 1 Decembrie — the flag, the bean pot…"
+      "text": "Home What's new A dated list of what this site has added, from the GitHub Pages start through now. Newest first. Updated when the site grows. 10 Dec 2026 A new page on Rusalii — the linden branches, the Căluș, and two plates. 9 Dec 2026 A new page on Sângiorz — the green branches, the milk measuring, and two plates. 8 Dec 2026 A little more copy on The mill — the line, the stone by the gate, and a second plate. 7 Dec 2026 A new page on Zilele Babelor — Baba Dochia, the nine days, and two plates. 4 Dec 2026 A new page on Ziua Ursului — the bear at the den, Stretenie, and two plates. 3 Dec 2026 A new page on Bobotează — the cross in the water, Sfântul Ion, and two plates. 2 Dec 2026 A new page on Anul Nou — the plugușor, the sorcova, and two plates. 1 Dec 2026 A new page on Crăciun — the morning after Ajun, the table, and two plates. 30 Nov 2026 A new page on Ignat — the straw, the…"
     },
     {
       "title": "Wildlife",
