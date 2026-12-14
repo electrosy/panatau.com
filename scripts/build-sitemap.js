@@ -24,7 +24,7 @@ var LASTMOD = {
   "colinde.html": "2026-12-02",
   "martisor.html": "2026-12-07",
   "sanziene.html": "2026-12-09",
-  "shepherds.html": "2026-12-09",
+  "shepherds.html": "2026-12-14",
   "women.html": "2026-11-02",
   "wedding.html": "2026-11-03",
   "dialects.html": "2026-11-04",
@@ -39,9 +39,9 @@ var LASTMOD = {
   "romance.html": "2026-11-25",
   "house.html": "2026-11-18",
   "borders.html": "2026-11-27",
-  "year.html": "2026-12-10",
+  "year.html": "2026-12-14",
   "orthodoxy.html": "2026-11-26",
-  "north.html": "2026-12-09",
+  "north.html": "2026-12-14",
   "andrei.html": "2026-12-01",
   "nicolae.html": "2026-12-01",
   "unire.html": "2026-12-01",
@@ -51,8 +51,9 @@ var LASTMOD = {
   "boboteaza.html": "2026-12-04",
   "ziua-ursului.html": "2026-12-04",
   "babele.html": "2026-12-09",
-  "sangiorz.html": "2026-12-09",
+  "sangiorz.html": "2026-12-14",
   "rusalii.html": "2026-12-10",
+  "sumedru.html": "2026-12-14",
   "moara.html": "2026-12-08"
 };
 
