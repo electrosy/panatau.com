@@ -23,7 +23,7 @@ var LASTMOD = {
   "men.html": "2026-10-26",
   "colinde.html": "2026-12-02",
   "martisor.html": "2026-12-07",
-  "sanziene.html": "2026-12-09",
+  "sanziene.html": "2026-12-28",
   "shepherds.html": "2026-12-14",
   "women.html": "2026-11-02",
   "wedding.html": "2026-11-03",
@@ -39,7 +39,7 @@ var LASTMOD = {
   "romance.html": "2026-11-25",
   "house.html": "2026-11-18",
   "borders.html": "2026-11-27",
-  "year.html": "2026-12-24",
+  "year.html": "2026-12-28",
   "orthodoxy.html": "2026-11-26",
   "north.html": "2026-12-14",
   "andrei.html": "2026-12-01",
@@ -57,6 +57,7 @@ var LASTMOD = {
   "florii.html": "2026-12-21",
   "blagovestenia.html": "2026-12-21",
   "inaltarea.html": "2026-12-24",
+  "santamaria.html": "2026-12-28",
   "moara.html": "2026-12-08"
 };
 
